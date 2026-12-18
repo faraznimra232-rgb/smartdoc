@@ -1,0 +1,20 @@
+opencv-python-headless
+paddleocr
+paddlepaddle
+pytesseract
+fastapi
+uvicorn
+python-multipart
+streamlit
+pandas
+pydantic>=2
+pdf2image
+requests
+pypdfium2
+numpy
+pillow
+rapidfuzz
+jiwer
+# optional (large, pulls in PyTorch) - only needed for the EasyOCR comparison:
+# easyocr
+openpyxl

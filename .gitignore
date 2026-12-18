@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+# datasets and generated data (don't commit big files or anything personal)
+data/raw/
+data/processed/
+data/labels/*
+!data/labels/example.json
+eval/results.md
+eval/errors.json
+.streamlit/secrets.toml

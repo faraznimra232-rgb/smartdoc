@@ -1,0 +1,11 @@
+{
+  "vendor": "Al-Noor General Store",
+  "date": "2025-03-14",
+  "total": 3150.0,
+  "currency": "PKR",
+  "items": [
+    {"name": "Basmati Rice 5kg", "qty": 1, "price": 1450.0},
+    {"name": "Cooking Oil 1L", "qty": 2, "price": 520.0},
+    {"name": "Sugar 1kg", "qty": 1, "price": 165.0}
+  ]
+}
